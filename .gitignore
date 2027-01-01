@@ -1,0 +1,17 @@
+cat > .gitignore <<'EOF'
+# CLion
+.idea/
+
+# CMake
+cmake-build-*/
+build/
+
+# macOS
+.DS_Store
+
+# Compiled files
+*.o
+*.obj
+*.exe
+*.app/
+EOF
