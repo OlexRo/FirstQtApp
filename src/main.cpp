@@ -1,12 +1,19 @@
-#include <QApplication>
-#include "views/MainWindow.h"
+#include <QApplication>       // Класс управления жизненным циклом приложения
+#include "views/MainWindow.h" // Подключение собственного класса главного окна
 
+// Точка входа в программу
 int main(int argc, char* argv[]) {
 
+	// Создание и инициализация графического приложения
 	QApplication app(argc, argv);
 
+	// Создание экземпляра собственного класса главного окна
 	MainWindow window;
+
+	// Отображение главного окна на экране
 	window.show();
 
+	// Запуск основного цикла обработки событий
+	// Возвращение кода завершения приложения
 	return QApplication::exec();
 }
